@@ -34,17 +34,18 @@ img{max-width:100%;display:block}
 header{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:2px dashed var(--line)}
 .nav{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.logo-mark{width:36px;height:58px;display:grid;place-items:center;flex-shrink:0;color:#17120E}
+.logo-mark{width:60px;height:60px;display:grid;place-items:center;flex-shrink:0;color:#17120E}
 @media(prefers-color-scheme:dark){.logo-mark{color:#FFF3E0}}
 .logo-mark svg{width:100%;height:100%}
 .logo-words{font-family:'Anton',sans-serif;font-size:15.5px;line-height:1.04;letter-spacing:.03em;text-transform:uppercase}
-.s-stroke{stroke:currentColor;fill:none;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}
+.s-outline{stroke:currentColor;fill:none;stroke-width:28;stroke-linejoin:miter;stroke-linecap:square}
+.s-inner{stroke:currentColor;fill:none;stroke-width:13;stroke-linecap:square}
 .brand-lockup{display:flex;gap:26px;align-items:center;background:#FBFAF7;color:#14100D;border:2px solid var(--line);border-radius:24px;padding:26px;flex-wrap:wrap}
 .brand-lockup .tee-print{display:flex;gap:18px;align-items:center}
-.brand-lockup svg{width:88px;height:144px;flex-shrink:0;color:#14100D}
+.brand-lockup svg{width:150px;height:150px;flex-shrink:0;color:#14100D}
 .brand-lockup .brand-name{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(30px,4.6vw,44px);line-height:1.04;letter-spacing:.015em;text-transform:uppercase}
 .brand-lockup .brand-tag{font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(10px,1.4vw,12.5px);color:#14100D;margin-top:10px;line-height:1.7}
-@media(max-width:640px){header .nav>.cta{display:none}.logo-mark{width:28px;height:46px}.logo-words{font-size:12.5px}.navlinks{margin-left:0}.navlinks button{padding:8px 11px;font-size:14px}.nav{gap:6px;padding:8px 0}}
+@media(max-width:640px){header .nav>.cta{display:none}.logo-mark{width:48px;height:48px}.logo-words{font-size:12.5px}.navlinks{margin-left:0}.navlinks button{padding:8px 11px;font-size:14px}.nav{gap:6px;padding:8px 0}}
 .navlinks{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
 .navlinks button{border:0;background:transparent;padding:10px 14px;border-radius:999px;font-weight:800;cursor:pointer;color:var(--ink);font-size:15px}
 .navlinks button:hover{background:var(--card2)}
@@ -170,7 +171,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 <body>
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#" onclick="go('home');return false;" aria-label="Super Student Tutors, home"><span class="logo-mark"><svg viewBox="0 0 64 104" aria-hidden="true"><path class="s-stroke" d="M32 3 L54 27 L54 45 L33 58 L10 71 L10 86 L32 101"/><path class="s-stroke" d="M32 3 L10 27 L10 45 L31 58 L54 71 L54 86 L32 101"/><path class="s-stroke" d="M25 33 L25 46 L37 57"/><path class="s-stroke" d="M27 59 L39 70 L39 88"/></svg></span><span class="logo-words">Super<br>Student<br>Tutors</span></a>
+    <a class="logo" href="#" onclick="go('home');return false;" aria-label="Super Student Tutors, home"><span class="logo-mark"><svg viewBox="0 0 1000 1000" aria-hidden="true"><path class="s-outline" d="M500 114 L374 281 L374 447 L500 500 L374 553 L374 719 L500 886 L626 719 L626 553 L500 500 L626 447 L626 281 Z"/><path class="s-inner" d="M500 286 L500 449"/><path class="s-inner" d="M500 551 L500 714"/></svg></span><span class="logo-words">Super<br>Student<br>Tutors</span></a>
     <nav class="navlinks" aria-label="Main">
       <button data-nav="home" class="active" onclick="go('home')">Home</button>
       <button data-nav="about" onclick="go('about')">About</button>
@@ -210,7 +211,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
   <div class="section" style="margin-top:34px">
     <div class="brand-lockup">
       <div class="tee-print">
-        <svg viewBox="0 0 64 104" aria-hidden="true"><path class="s-stroke" d="M32 3 L54 27 L54 45 L33 58 L10 71 L10 86 L32 101"/><path class="s-stroke" d="M32 3 L10 27 L10 45 L31 58 L54 71 L54 86 L32 101"/><path class="s-stroke" d="M25 33 L25 46 L37 57"/><path class="s-stroke" d="M27 59 L39 70 L39 88"/></svg>
+        <svg viewBox="0 0 1000 1000" aria-hidden="true"><path class="s-outline" d="M500 114 L374 281 L374 447 L500 500 L374 553 L374 719 L500 886 L626 719 L626 553 L500 500 L626 447 L626 281 Z"/><path class="s-inner" d="M500 286 L500 449"/><path class="s-inner" d="M500 551 L500 714"/></svg>
         <div><div class="brand-name">Super<br>Student<br>Tutors</div><div class="brand-tag">Tutoring for students<br>by students</div></div>
       </div>
       <p style="flex:1;min-width:240px;max-width:38ch;margin:0;color:#5C4A3A">That is us, the team behind SkillSwap, and the mark on our team tee. SkillSwap is our app: the rooms, the barter hours and the tutor profiles below all run under this name.</p>
